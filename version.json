@@ -1,6 +1,6 @@
 {
-    "version": "1.6.6",
+    "version": "1.6.7",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.6/BeanTab.apk",
-    "notes": "Kompyuter orqali chop etish (telefonda IP kerak emas), PIN'ni klaviaturada yozish, Stollar tugmalari tuzatildi."
+    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.7/BeanTab.apk",
+    "notes": "Ombor va sotuv ko'p qurilmali ishonchlilik tuzatildi (ma'lumot qaytib qolishi/ko'rinmay ketishi), ombor qurilmalar orasida yangilanadi, POS'da zaxira ko'rinadi."
 }
