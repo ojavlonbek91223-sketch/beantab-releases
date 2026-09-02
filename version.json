@@ -1,6 +1,6 @@
 {
-    "version": "1.6.5",
+    "version": "1.6.6",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.5/BeanTab.apk",
-    "notes": "Smena Stollar ekranida, olib ketish/yetkazish tugmalari, chekni bekor qilish, bo'lib to'lash, 3 xil PIN (egasi/menejer/ofitsiant), ombor-menyu birlashuvi va menyu ko'rinmay qolishi tuzatildi."
+    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.6/BeanTab.apk",
+    "notes": "Kompyuter orqali chop etish (telefonda IP kerak emas), PIN'ni klaviaturada yozish, Stollar tugmalari tuzatildi."
 }
