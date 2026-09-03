@@ -1,6 +1,6 @@
 {
-    "version": "1.6.7",
+    "version": "1.6.8",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.7/BeanTab.apk",
-    "notes": "Ombor va sotuv ko'p qurilmali ishonchlilik tuzatildi (ma'lumot qaytib qolishi/ko'rinmay ketishi), ombor qurilmalar orasida yangilanadi, POS'da zaxira ko'rinadi."
+    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.8/BeanTab.apk",
+    "notes": "Avtomatik yangilash tuzatildi (osilib qolmaydi), zakaz miltillashi tuzatildi, 'Yangilash' tugmasi qo'shildi."
 }
