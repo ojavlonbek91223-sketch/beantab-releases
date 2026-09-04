@@ -1,6 +1,6 @@
 {
-    "version": "1.6.9",
+    "version": "1.6.10",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.9/BeanTab.apk",
-    "notes": "Xodim bo'yicha zakaz hisobi, bo'lib to'lash chek/hisobotda, Paynet, tugagan mahsulotni bloklash, sotuvlarda Yangilash."
+    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.10/BeanTab.apk",
+    "notes": "Ombor 'yo'q' xatosi tuzatildi; xodimlar o'z telefoni+paroli bilan kiradi (kim qancha zakaz oldi)."
 }
