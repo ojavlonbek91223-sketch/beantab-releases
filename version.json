@@ -1,6 +1,6 @@
 {
-    "version": "1.6.8",
+    "version": "1.6.9",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.8/BeanTab.apk",
-    "notes": "Avtomatik yangilash tuzatildi (osilib qolmaydi), zakaz miltillashi tuzatildi, 'Yangilash' tugmasi qo'shildi."
+    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.9/BeanTab.apk",
+    "notes": "Xodim bo'yicha zakaz hisobi, bo'lib to'lash chek/hisobotda, Paynet, tugagan mahsulotni bloklash, sotuvlarda Yangilash."
 }
