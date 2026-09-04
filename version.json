@@ -1,6 +1,6 @@
 {
     "version": "1.6.10",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://github.com/ojavlonbek91223-sketch/beantab-releases/releases/download/v1.6.10/BeanTab.apk",
-    "notes": "Ombor 'yo'q' xatosi tuzatildi; xodimlar o'z telefoni+paroli bilan kiradi (kim qancha zakaz oldi)."
+    "android": "https://cafe-pos-sh91.onrender.com/api/update/android",
+    "notes": "Ombor 'yo'q' xatosi tuzatildi; xodimlar o'z telefoni+paroli bilan kiradi (kim qancha zakaz oldi). Telefon yangilanishi endi server orqali (tez)."
 }
