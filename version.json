@@ -1,6 +1,6 @@
 {
-    "version": "1.6.10",
+    "version": "1.6.11",
     "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
     "android": "https://cafe-pos-sh91.onrender.com/api/update/android",
-    "notes": "Ombor 'yo'q' xatosi tuzatildi; xodimlar o'z telefoni+paroli bilan kiradi (kim qancha zakaz oldi). Telefon yangilanishi endi server orqali (tez)."
+    "notes": "Menejer Xarajatlar bo'limini ko'radi va boshqaradi."
 }
