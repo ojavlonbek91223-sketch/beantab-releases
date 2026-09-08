@@ -1,6 +1,6 @@
 {
-    "version": "1.6.11",
-    "windows": "https://cafe-pos-sh91.onrender.com/api/update/windows",
-    "android": "https://cafe-pos-sh91.onrender.com/api/update/android",
-    "notes": "Menejer Xarajatlar bo'limini ko'radi va boshqaradi."
+    "version": "1.6.12",
+    "windows": "https://beantab.uz/api/update/windows",
+    "android": "https://beantab.uz/api/update/android",
+    "notes": "Server O'zbekistonga ko'chirildi — ancha tez. Barcha ma'lumot va parollar saqlangan. Menejer Xarajatlarni ko'radi."
 }
