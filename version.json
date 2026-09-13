@@ -1,6 +1,6 @@
 {
-    "version": "1.6.12",
+    "version": "1.6.13",
     "windows": "https://beantab.uz/api/update/windows",
     "android": "https://beantab.uz/api/update/android",
-    "notes": "Server O'zbekistonga ko'chirildi — ancha tez. Barcha ma'lumot va parollar saqlangan. Menejer Xarajatlarni ko'radi."
+    "notes": "Smena yopishda kassadagi naqd pulni sanash va farqni ko'rish. Omborda reviziya (inventarizatsiya). Restoran egalari uchun hisobot: beantab.uz/biznes"
 }
