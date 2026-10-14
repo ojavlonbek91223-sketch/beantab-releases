@@ -1,6 +1,6 @@
 {
-    "version": "1.6.13",
+    "version": "1.7.0",
     "windows": "https://beantab.uz/api/update/windows",
     "android": "https://beantab.uz/api/update/android",
-    "notes": "Smena yopishda kassadagi naqd pulni sanash va farqni ko'rish. Omborda reviziya (inventarizatsiya). Restoran egalari uchun hisobot: beantab.uz/biznes"
+    "notes": "Xarajatda to'lov turini tanlash (naqd, karta, Payme, Paynet, boshqa) va smena oynasida xarajatlar ro'yxati. Ombor: kirim hujjatlari, yetkazib beruvchilar, chiqim aktlari, tayyorlov, bir nechta ombor. Taom variantlari (masalan, bodom suti). Yangi hisobotlar: tannarx va marja, sarf va yo'qotish, ABC tahlil."
 }
