@@ -1,6 +1,6 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "windows": "https://beantab.uz/api/update/windows",
     "android": "https://beantab.uz/api/update/android",
-    "notes": "Xarajatda to'lov turini tanlash (naqd, karta, Payme, Paynet, boshqa) va smena oynasida xarajatlar ro'yxati. Ombor: kirim hujjatlari, yetkazib beruvchilar, chiqim aktlari, tayyorlov, bir nechta ombor. Taom variantlari (masalan, bodom suti). Yangi hisobotlar: tannarx va marja, sarf va yo'qotish, ABC tahlil."
+    "notes": "Internetsiz rejim: internet uzilsa ham kassa zakaz va to'lovni qabul qiladi, internet qaytganda o'zi yuboradi. To'lovdan keyin chek avtomatik chiqadi; printer bo'lmasa chek ekranda ko'rinadi. Stoldagi QR kod orqali Telegram'dan buyurtma. Kirish: telefon raqami +998 bilan ham, busiz ham. Telefon (ofitsiant) ilovasi keyinroq yangilanadi — telefonda hozircha «Keyinroq» ni bosing."
 }
