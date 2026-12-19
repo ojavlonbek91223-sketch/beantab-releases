@@ -1,6 +1,6 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "windows": "https://beantab.uz/api/update/windows",
     "android": "https://beantab.uz/api/update/android",
-    "notes": "Internetsiz rejim: internet uzilsa ham kassa zakaz va to'lovni qabul qiladi, internet qaytganda o'zi yuboradi. To'lovdan keyin chek avtomatik chiqadi; printer bo'lmasa chek ekranda ko'rinadi. Stoldagi QR kod orqali Telegram'dan buyurtma. Kirish: telefon raqami +998 bilan ham, busiz ham. Telefon (ofitsiant) ilovasi keyinroq yangilanadi — telefonda hozircha «Keyinroq» ni bosing."
+    "notes": "Printer, manzil va boshqa sozlamalar endi dastur yopilganda yo'qolmaydi. Yetkazib berish va olib ketishda mijoz telefoni yoziladi va chekda chiqadi. To'lovdan keyin chek har doim ekranda ko'rinadi. Yangilagandan keyin printer va manzilni bir marta tekshirib qo'ying. Telefon (ofitsiant) ilovasi keyinroq yangilanadi — telefonda hozircha «Keyinroq» ni bosing."
 }
